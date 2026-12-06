@@ -2285,3 +2285,519 @@ footer p {
         padding: 28px;
     }
 }
+
+
+/* =========================================
+   CANCER AS A CITY ILLUSTRATION
+   ========================================= */
+
+.city-explainer {
+    width: 100%;
+    padding: 105px 7%;
+    background: #0d2932;
+    color: #fff;
+}
+
+.city-explainer-intro,
+.cancer-city-picture,
+.city-analogy-grid {
+    width: min(1180px, 100%);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.city-explainer-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 80px;
+    align-items: start;
+    margin-bottom: 55px;
+}
+
+.city-kicker {
+    margin: 0 0 18px;
+    color: #87d9d6;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+}
+
+.city-explainer-intro h2 {
+    max-width: 650px;
+    margin: 0;
+    font-size: clamp(40px, 5vw, 64px);
+    line-height: 1.06;
+    letter-spacing: -0.035em;
+}
+
+.city-intro-copy {
+    padding-top: 34px;
+}
+
+.city-intro-copy p {
+    margin: 0 0 18px;
+    color: #d6e7e9;
+    font-size: 18px;
+    line-height: 1.75;
+}
+
+.cancer-city-picture {
+    position: relative;
+    min-height: 610px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 24px;
+    background:
+        linear-gradient(to bottom, #b9e6eb 0%, #d7f0f1 52%, #829ca0 52%, #829ca0 58%, #243d43 58%, #172c32 100%);
+    box-shadow: 0 28px 70px rgba(0, 0, 0, 0.25);
+}
+
+.city-sky {
+    position: absolute;
+    inset: 0 0 48% 0;
+    background:
+        radial-gradient(circle at 82% 20%, rgba(255, 255, 255, 0.85) 0 4%, transparent 4.2%),
+        linear-gradient(155deg, transparent 42%, rgba(255, 255, 255, 0.34) 42.5%, transparent 43%);
+}
+
+.city-cloud {
+    position: absolute;
+    width: 120px;
+    height: 28px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.65);
+}
+
+.city-cloud::before,
+.city-cloud::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: inherit;
+}
+
+.city-cloud::before {
+    width: 48px;
+    height: 48px;
+    left: 20px;
+    bottom: 0;
+}
+
+.city-cloud::after {
+    width: 62px;
+    height: 62px;
+    right: 14px;
+    bottom: 0;
+}
+
+.city-cloud-one {
+    left: 10%;
+    top: 12%;
+    animation: city-cloud-drift 12s ease-in-out infinite;
+}
+
+.city-cloud-two {
+    right: 13%;
+    top: 22%;
+    transform: scale(0.7);
+    animation: city-cloud-drift 15s ease-in-out infinite reverse;
+}
+
+.city-skyline {
+    position: absolute;
+    left: 5%;
+    right: 5%;
+    bottom: 42%;
+    height: 310px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 2.5%;
+}
+
+.city-building {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    align-content: start;
+    padding: 22px 15px;
+    background: #2b5b68;
+    border-radius: 5px 5px 0 0;
+    box-shadow: inset -10px 0 0 rgba(0, 0, 0, 0.1);
+}
+
+.city-building span {
+    display: block;
+    height: 18px;
+    border-radius: 2px;
+    background: #f2ce68;
+    box-shadow: 0 34px 0 #f2ce68, 0 68px 0 #f2ce68, 0 102px 0 #f2ce68;
+}
+
+.city-building strong {
+    position: absolute;
+    left: 50%;
+    bottom: 16px;
+    width: max-content;
+    max-width: 130px;
+    transform: translateX(-50%);
+    color: #fff;
+    font-size: 11px;
+    line-height: 1.2;
+    letter-spacing: 0.08em;
+    text-align: center;
+}
+
+.city-building-one {
+    width: 15%;
+    height: 190px;
+    background: #527d87;
+}
+
+.city-building-two {
+    width: 21%;
+    height: 270px;
+}
+
+.city-building-three {
+    width: 14%;
+    height: 220px;
+    background: #416f79;
+}
+
+.city-building-four {
+    width: 22%;
+    height: 300px;
+}
+
+.city-building-five {
+    width: 14%;
+    height: 175px;
+    background: #5e8790;
+}
+
+.tumour-building {
+    background: #744878;
+    box-shadow: inset -12px 0 0 rgba(43, 16, 47, 0.16);
+}
+
+.resistant-building {
+    background: #9a5d48;
+    border-top: 8px solid #e8a447;
+    box-shadow: inset -12px 0 0 rgba(72, 29, 15, 0.16);
+}
+
+.city-signal {
+    position: absolute;
+    z-index: 4;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #f6b64f;
+    box-shadow: 0 0 0 8px rgba(246, 182, 79, 0.18);
+    animation: city-signal-travel 3.5s ease-in-out infinite;
+}
+
+.city-signal-one {
+    left: 31%;
+    top: 27%;
+}
+
+.city-signal-two {
+    left: 53%;
+    top: 34%;
+    animation-delay: 1s;
+}
+
+.city-signal-three {
+    right: 24%;
+    top: 23%;
+    animation-delay: 2s;
+}
+
+.city-road {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 19%;
+    height: 118px;
+    background: #27353a;
+    border-top: 7px solid #d6dad9;
+    border-bottom: 7px solid #d6dad9;
+}
+
+.road-line {
+    position: absolute;
+    top: 52px;
+    width: 12%;
+    height: 5px;
+    background: #f4d86d;
+}
+
+.road-line-one { left: 5%; }
+.road-line-two { left: 29%; }
+.road-line-three { left: 53%; }
+.road-line-four { left: 77%; }
+
+.immune-vehicle {
+    position: absolute;
+    z-index: 6;
+    left: 9%;
+    bottom: 28%;
+    width: 118px;
+    height: 56px;
+    border-radius: 10px 16px 7px 7px;
+    background: #42a8b0;
+    box-shadow: inset -10px 0 rgba(0, 0, 0, 0.12);
+    animation: immune-vehicle-drive 9s linear infinite;
+}
+
+.immune-vehicle::before {
+    content: "IMMUNE";
+    position: absolute;
+    left: 12px;
+    bottom: 13px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.vehicle-light {
+    position: absolute;
+    top: -10px;
+    left: 48px;
+    width: 26px;
+    height: 10px;
+    border-radius: 8px 8px 2px 2px;
+    background: #ef645c;
+    box-shadow: 0 0 12px #ef645c;
+}
+
+.vehicle-window {
+    position: absolute;
+    right: 13px;
+    top: 11px;
+    width: 29px;
+    height: 18px;
+    border-radius: 3px;
+    background: #d9f5f5;
+}
+
+.vehicle-wheel {
+    position: absolute;
+    bottom: -11px;
+    width: 23px;
+    height: 23px;
+    border: 6px solid #142328;
+    border-radius: 50%;
+    background: #9eafb2;
+}
+
+.vehicle-wheel-one { left: 17px; }
+.vehicle-wheel-two { right: 17px; }
+
+.city-subway {
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    bottom: 8%;
+    height: 34px;
+}
+
+.subway-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 15px;
+    height: 4px;
+    background: #d5ebec;
+}
+
+.subway-stop {
+    position: absolute;
+    top: 5px;
+    width: 24px;
+    height: 24px;
+    border: 5px solid #d5ebec;
+    border-radius: 50%;
+    background: #734777;
+}
+
+.subway-stop-one { left: 12%; }
+.subway-stop-two { left: 48%; background: #42a8b0; }
+.subway-stop-three { right: 12%; background: #e8a447; }
+
+.city-picture-label {
+    position: absolute;
+    z-index: 8;
+    padding: 8px 11px;
+    border-radius: 5px;
+    background: rgba(13, 41, 50, 0.9);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+}
+
+.label-neighbourhood { left: 8%; top: 16%; }
+.label-signals { right: 7%; top: 14%; }
+.label-immune { left: 7%; bottom: 39%; }
+.label-road { right: 7%; bottom: 29%; }
+
+.city-analogy-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 26px;
+    padding-top: 52px;
+}
+
+.city-analogy-grid article {
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.city-analogy-number {
+    display: block;
+    margin-bottom: 24px;
+    color: #87d9d6;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.city-analogy-grid h3 {
+    margin: 0 0 14px;
+    font-size: 22px;
+    line-height: 1.25;
+}
+
+.city-analogy-grid p {
+    margin: 0;
+    color: #d6e7e9;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+@keyframes city-cloud-drift {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(35px); }
+}
+
+@keyframes city-signal-travel {
+    0%, 100% { opacity: 0.3; transform: translate(0, 0) scale(0.75); }
+    50% { opacity: 1; transform: translate(35px, 22px) scale(1.2); }
+}
+
+@keyframes immune-vehicle-drive {
+    0% { transform: translateX(-170px); }
+    100% { transform: translateX(calc(100vw - 50px)); }
+}
+
+@media (max-width: 950px) {
+    .city-explainer-intro {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .city-intro-copy {
+        padding-top: 10px;
+    }
+
+    .city-analogy-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cancer-city-picture {
+        min-height: 540px;
+    }
+}
+
+@media (max-width: 650px) {
+    .city-explainer {
+        padding: 75px 7%;
+    }
+
+    .city-explainer-intro {
+        margin-bottom: 40px;
+    }
+
+    .city-explainer-intro h2 {
+        font-size: 40px;
+    }
+
+    .cancer-city-picture {
+        min-height: 470px;
+        border-radius: 16px;
+    }
+
+    .city-skyline {
+        left: 2%;
+        right: 2%;
+        gap: 1.5%;
+        height: 245px;
+    }
+
+    .city-building {
+        padding: 14px 8px;
+    }
+
+    .city-building span {
+        height: 12px;
+        box-shadow: 0 24px 0 #f2ce68, 0 48px 0 #f2ce68, 0 72px 0 #f2ce68;
+    }
+
+    .city-building strong {
+        display: none;
+    }
+
+    .city-building-one { height: 145px; }
+    .city-building-two { height: 210px; }
+    .city-building-three { height: 170px; }
+    .city-building-four { height: 225px; }
+    .city-building-five { height: 135px; }
+
+    .city-road {
+        bottom: 20%;
+        height: 92px;
+    }
+
+    .road-line {
+        top: 41px;
+    }
+
+    .immune-vehicle {
+        bottom: 30%;
+        transform: scale(0.8);
+    }
+
+    .city-picture-label {
+        font-size: 10px;
+    }
+
+    .label-neighbourhood { left: 4%; top: 12%; }
+    .label-signals { right: 4%; top: 12%; }
+    .label-immune { left: 4%; bottom: 42%; }
+    .label-road { right: 4%; bottom: 30%; }
+
+    .city-analogy-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .city-analogy-grid article {
+        padding: 26px 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .city-cloud,
+    .city-signal,
+    .immune-vehicle {
+        animation: none;
+    }
+
+    .immune-vehicle {
+        left: 40%;
+    }
+}
